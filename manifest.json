@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "HiringCafe Export",
+  "version": "1.0",
+  "description": "Export HiringCafe job listings to CSV",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Export HiringCafe Jobs"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://hiring.cafe/*", "*://*.hiring.cafe/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
